@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume to PDF Converter</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <h1>Converting Resume to PDF...</h1>
+    <script>
+        window.jsPDF = window.jspdf.jsPDF;
+        
+        const img = new Image();
+        img.onload = function() {
+            // Create PDF with letter size (8.5 x 11 inches)
+            const pdf = new jsPDF({
+                orientation: 'portrait',
+                unit: 'in',
+                format: 'letter'
+            });
+            
+            // Calculate dimensions to fit the page
+            const pageWidth = 8.5;
+            const pageHeight = 11;
+            const margin = 0.5;
+            
+            const imgWidth = pageWidth - (2 * margin);
+            const imgHeight = (img.height * imgWidth) / img.width;
+            
+            // Add image to PDF
+            pdf.addImage(img, 'PNG', margin, margin, imgWidth, imgHeight);
+            
+            // Save the PDF
+            pdf.save('resume.pdf');
+            
+            document.body.innerHTML = '<h1>✅ PDF Generated! Check your downloads folder.</h1>';
+        };
+        
+        img.src = './resume.png';
+    </script>
+</body>
+</html>
