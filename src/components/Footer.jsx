@@ -14,7 +14,7 @@ const Footer = () => {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-2xl font-bold mb-2">Jessica Puozaa</h2>
+            <h2 className="text-2xl font-bold mb-2">Jessica Zunuo Puozaa</h2>
             <p className="text-gray-400">Full-Stack Developer & Problem Solver</p>
             <p className="text-gray-500 text-sm mt-2">Building amazing digital experiences</p>
           </motion.div>

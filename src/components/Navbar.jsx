@@ -47,7 +47,7 @@ const Navbar = () => {
           whileHover={{ scale: 1.05 }}
           className="flex items-center space-x-2"
         >
-          <span className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{'{J}'}</span>
+          <span className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{'{JZP}'}</span>
           <span className="text-lg font-semibold text-gray-800 dark:text-white">Jessica Zunuo</span>
         </motion.div>
 

@@ -44,7 +44,7 @@ const Hero = () => {
           <AvailabilityBadge />
 
           <h1 className="text-5xl md:text-7xl font-bold text-gray-800 dark:text-white mb-4 mt-4">
-            I'm <span className="text-indigo-600 dark:text-indigo-400">Jessica Puozaa</span>
+            I'm <span className="text-indigo-600 dark:text-indigo-400">Jessica Zunuo Puozaa</span>
           </h1>
           <h2 className="text-xl md:text-2xl text-indigo-600 dark:text-indigo-400 mb-6 h-12 font-semibold">
             {typedText}<span className="animate-pulse">|</span>
